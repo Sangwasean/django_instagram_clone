@@ -18,7 +18,8 @@ static/
 media/
 #Ignore Configuration files used by your code
 .idea/
-.vscode/
 #excludes migrations
 */migrations/
 
+config.bat
+node_modules
